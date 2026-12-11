@@ -1,5 +1,8 @@
 🚙 ALL-TERRAIN VARIABLE-CONFIGURATION ROVER
 
+<img width="806" height="677" alt="Screenshot 2026-11-30 001141" src="https://github.com/user-attachments/assets/a1a19271-ed5f-4c71-8d28-3f8a9e02e275" />
+
+
 <h2 align="center">🏆 ASME IAM3D 2027 – KERALA EDITION</h2>
 
 <p align="center">
